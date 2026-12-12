@@ -15,6 +15,9 @@ export default defineConfig({
     coverage: {
       reporter: ['text', 'text-summary'],
     },
+    setupFiles: [
+      './vitest.setup.ts'
+    ]
   },
   resolve: {
     extensions: ['.mjs', '.js', '.ts', '.jsx', '.tsx', '.json', '.vue'],
